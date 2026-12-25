@@ -75,7 +75,7 @@ EchoAssist was rigorously evaluated on the official held-out test split of **1,2
 | Metric | Test Set Value (1,277 samples) | Clinical Significance |
 | :--- | :---: | :--- |
 | **Mean Absolute Error (MAE)** | **4.47%** | Substantially outperforms human inter-observer variability ($\approx 7-12\%$). |
-| **Root Mean Squared Error (RMSE)** | **6.29%** | Demonstrates low residual variance and absence of extreme outliers. |
+| **Root Mean Squared Error (RMSE)** | **6.19%** | Demonstrates low residual variance and absence of extreme outliers. |
 | **Coefficient of Determination ($R^2$)** | **0.744** | Explains 74.4% of total variance in cardiac ejection fraction. |
 | **Pearson Correlation ($r$)** | **0.863** | Demonstrates strong, statistically significant linear agreement ($p < 0.001$). |
 | **Validation Benchmark** | **4.35% MAE ($R^2 = 0.773$)** | Verified optimal convergence across validation epochs. |
